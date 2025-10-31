@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblIP = new DevExpress.XtraEditors.LabelControl();
+            this.lblIP = new System.Windows.Forms.Label();
             this.txtIP = new System.Windows.Forms.TextBox();
-            this.lblPort = new DevExpress.XtraEditors.LabelControl();
+            this.lblPort = new System.Windows.Forms.Label();
             this.txtPort = new System.Windows.Forms.TextBox();
             this.btnConnect = new System.Windows.Forms.Button();
             this.lstMessages = new System.Windows.Forms.ListBox();
@@ -40,41 +40,43 @@
             // 
             // lblIP
             // 
+            this.lblIP.AutoSize = true;
             this.lblIP.Location = new System.Drawing.Point(47, 33);
             this.lblIP.Name = "lblIP";
-            this.lblIP.Size = new System.Drawing.Size(75, 16);
+            this.lblIP.Size = new System.Drawing.Size(20, 16);
             this.lblIP.TabIndex = 0;
-            this.lblIP.Text = "labelControl1";
+            this.lblIP.Text = "IP:";
             // 
             // txtIP
             // 
-            this.txtIP.Location = new System.Drawing.Point(166, 37);
+            this.txtIP.Location = new System.Drawing.Point(166, 30);
             this.txtIP.Name = "txtIP";
             this.txtIP.Size = new System.Drawing.Size(79, 22);
             this.txtIP.TabIndex = 1;
             // 
             // lblPort
             // 
-            this.lblPort.Location = new System.Drawing.Point(282, 37);
+            this.lblPort.AutoSize = true;
+            this.lblPort.Location = new System.Drawing.Point(282, 33);
             this.lblPort.Name = "lblPort";
-            this.lblPort.Size = new System.Drawing.Size(75, 16);
+            this.lblPort.Size = new System.Drawing.Size(34, 16);
             this.lblPort.TabIndex = 2;
-            this.lblPort.Text = "labelControl1";
+            this.lblPort.Text = "Port:";
             // 
             // txtPort
             // 
-            this.txtPort.Location = new System.Drawing.Point(429, 37);
+            this.txtPort.Location = new System.Drawing.Point(429, 30);
             this.txtPort.Name = "txtPort";
             this.txtPort.Size = new System.Drawing.Size(39, 22);
             this.txtPort.TabIndex = 3;
             // 
             // btnConnect
             // 
-            this.btnConnect.Location = new System.Drawing.Point(614, 36);
+            this.btnConnect.Location = new System.Drawing.Point(614, 30);
             this.btnConnect.Name = "btnConnect";
             this.btnConnect.Size = new System.Drawing.Size(75, 23);
             this.btnConnect.TabIndex = 4;
-            this.btnConnect.Text = "button1";
+            this.btnConnect.Text = "Bağlan";
             this.btnConnect.UseVisualStyleBackColor = true;
             this.btnConnect.Click += new System.EventHandler(this.btnConnect_Click);
             // 
@@ -100,7 +102,7 @@
             this.btnSend.Name = "btnSend";
             this.btnSend.Size = new System.Drawing.Size(75, 23);
             this.btnSend.TabIndex = 7;
-            this.btnSend.Text = "button1";
+            this.btnSend.Text = "Gönder";
             this.btnSend.UseVisualStyleBackColor = true;
             this.btnSend.Click += new System.EventHandler(this.btnSend_Click);
             // 
@@ -118,18 +120,17 @@
             this.Controls.Add(this.txtIP);
             this.Controls.Add(this.lblIP);
             this.Name = "FormClient";
-            this.Text = "FormClient";
+            this.Text = "Client";
             this.Load += new System.EventHandler(this.FormClient_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         #endregion
 
-        private DevExpress.XtraEditors.LabelControl lblIP;
+        private System.Windows.Forms.Label lblIP;
         private System.Windows.Forms.TextBox txtIP;
-        private DevExpress.XtraEditors.LabelControl lblPort;
+        private System.Windows.Forms.Label lblPort;
         private System.Windows.Forms.TextBox txtPort;
         private System.Windows.Forms.Button btnConnect;
         private System.Windows.Forms.ListBox lstMessages;

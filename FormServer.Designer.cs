@@ -2,15 +2,8 @@
 {
     partial class FormServer
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,13 +15,9 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            this.lblPort = new DevExpress.XtraEditors.LabelControl();
+            this.lblPort = new System.Windows.Forms.Label();
             this.txtPort = new System.Windows.Forms.TextBox();
             this.btnStart = new System.Windows.Forms.Button();
             this.lstMessages = new System.Windows.Forms.ListBox();
@@ -38,11 +27,12 @@
             // 
             // lblPort
             // 
+            this.lblPort.AutoSize = true;
             this.lblPort.Location = new System.Drawing.Point(104, 30);
             this.lblPort.Name = "lblPort";
-            this.lblPort.Size = new System.Drawing.Size(75, 16);
+            this.lblPort.Size = new System.Drawing.Size(29, 17);
             this.lblPort.TabIndex = 0;
-            this.lblPort.Text = "labelControl1";
+            this.lblPort.Text = "Port";
             // 
             // txtPort
             // 
@@ -57,7 +47,7 @@
             this.btnStart.Name = "btnStart";
             this.btnStart.Size = new System.Drawing.Size(75, 23);
             this.btnStart.TabIndex = 2;
-            this.btnStart.Text = "button1";
+            this.btnStart.Text = "Başlat";
             this.btnStart.UseVisualStyleBackColor = true;
             this.btnStart.Click += new System.EventHandler(this.btnStart_Click);
             // 
@@ -83,7 +73,7 @@
             this.btnSend.Name = "btnSend";
             this.btnSend.Size = new System.Drawing.Size(75, 23);
             this.btnSend.TabIndex = 5;
-            this.btnSend.Text = "button1";
+            this.btnSend.Text = "Gönder";
             this.btnSend.UseVisualStyleBackColor = true;
             this.btnSend.Click += new System.EventHandler(this.btnSend_Click);
             // 
@@ -103,12 +93,11 @@
             this.Load += new System.EventHandler(this.FormServer_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         #endregion
 
-        private DevExpress.XtraEditors.LabelControl lblPort;
+        private System.Windows.Forms.Label lblPort;
         private System.Windows.Forms.TextBox txtPort;
         private System.Windows.Forms.Button btnStart;
         private System.Windows.Forms.ListBox lstMessages;
